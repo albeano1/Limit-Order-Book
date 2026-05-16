@@ -1,0 +1,4 @@
+numpy>=1.24
+# Optional acceleration (pip install -e ".[numba]" or:)
+# numba>=0.58
+pytest>=7.0
