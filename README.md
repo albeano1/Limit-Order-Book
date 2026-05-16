@@ -46,6 +46,4 @@ pip install -e ".[numba]"
 
 Wire CSV or Parquet into `replay.make_csv_loader` by mapping rows to `Order` or build delta streams that call `OrderBook.submit` in timestamp order.
 
-## License
 
-MIT (add a `LICENSE` file if you open-source the repo).
